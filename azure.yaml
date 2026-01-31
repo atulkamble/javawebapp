@@ -1,0 +1,8 @@
+name: javawebapp
+metadata:
+  template: javawebapp@0.0.1
+services:
+  web:
+    project: .
+    language: java
+    host: appservice
